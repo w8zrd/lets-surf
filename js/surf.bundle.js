@@ -9128,12 +9128,9 @@
                                 jssStyleSheet: w,
                                 onClick: this.confirmResetStats
                             }, q.p.getString("resetAllStats")),
-                            
-                            // 1) Here's the new button:
                             a.createElement(Z.Of, {
                                 jssStyleSheet: w,
                                 onClick: () => {
-                                    // Open your donor link in a new tab.
                                     window.open("https://donorbox.org/w8zrd", "_blank");
                                 }
                             }, "Support Us")
